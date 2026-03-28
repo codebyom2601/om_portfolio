@@ -3,6 +3,14 @@
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
 
+html {
+  scroll-behavior: smooth;
+}
+
+canvas {
+  will-change: transform;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @layer base {

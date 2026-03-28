@@ -1,73 +1,91 @@
-# React + TypeScript + Vite
+# Om Pampattiwar | Backend Software Engineer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ **A high-performance, interactive portfolio showcasing modern backend engineering expertise.**
 
-Currently, two official plugins are available:
+Built with a focus on system architecture, scalability, and interactive 3D visualizations. This portfolio is designed to demonstrate technical depth through a premium user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Technical Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React 19, TypeScript, Vite
+- **Styling**: Tailwind CSS 4, Motion/React (formerly Framer Motion)
+- **3D Graphics**: Three.js, @react-three/fiber, @react-three/drei (Custom GLSL Shaders)
+- **Icons**: Lucide React
+- **Contact System**: EmailJS (Backendless integration)
+- **Deployment**: Optimized for Vercel/Netlify
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Key Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🌪️ Interactive System Map (Skills)
+A custom-built 3-tier orbital system that visualizes technical competencies.
+- **Inner Orbit**: Core Backend (Java, Spring Boot, REST APIs)
+- **Middle Orbit**: Systems & Messaging (Microservices, Kafka, gRPC)
+- **Outer Orbit**: Data, Infrastructure & AI (PostgreSQL, Docker, LangChain)
+- *Includes bidirectional interactivity with detailed skill cards.*
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### ⚡ GPU-Accelerated 3D Backgrounds
+- **Hero Section**: High-performance grid beam system.
+- **Contact Section**: Interactive 3D "Beams" animation using custom GLSL shaders for a deep-space technical aesthetic.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 📁 Backend-Focused Experience Timeline
+A vertical, glowing timeline highlighting high-impact technical metrics (e.g., "34% latency reduction", "99.9% uptime").
+
+### ✉️ Production contact system
+Fully functional contact form with:
+- **EmailJS Integration**: Messages sent directly to [omajaypampattiwar99@gmail.com](mailto:omajaypampattiwar99@gmail.com).
+- **Security**: Honeypot spam protection and regex validation.
+- **UX**: Loading, success, and error states with real-time feedback.
+
+---
+
+## 🛠️ Project Showcases
+
+### 🛒 Microservices E-Commerce
+- **Stack**: Kafka, gRPC, Spring Boot
+- **Role**: Backend events implementation
+- **Impact**: Split monolith into 6 independent services, improving deployment speed and fault tolerance.
+
+### 🧠 AI Content Engine
+- **Stack**: LangChain, OpenAI, Vector DBs
+- **Role**: Systems Architect
+- **Impact**: Built a RAG-based pipeline for highly contextual content generation.
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+- Node.js (v18+)
+- npm
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/codebyom2601/om_portfolio.git
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+### Building for Production
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📧 Contact
+- **Email**: omajaypampattiwar99@gmail.com
+- **LinkedIn**: [linkedin.com/in/ompampattiwar](https://linkedin.com/in/ompampattiwar)
+- **GitHub**: [github.com/codebyom2601](https://github.com/codebyom2601)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Designed & Developed with ❤️ by Om Pampattiwar*
